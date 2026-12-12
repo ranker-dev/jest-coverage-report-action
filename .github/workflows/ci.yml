@@ -4,6 +4,8 @@ on:
         branches: [main]
     workflow_dispatch:
 
+permissions:
+  contents: read
 jobs:
     ci:
         name: Building, linting, testing on node ${{ matrix.node }} and ${{ matrix.os }}
